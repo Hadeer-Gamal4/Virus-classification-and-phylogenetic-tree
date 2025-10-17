@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Virus_classification_and_phylogenetic_tree</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="Views\simplifiedTree1\simplifiedTree1.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Views\simplifiedTree1\simplifiedTree1.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Views\simplifiedTree2\simplifiedTree2.cshtml" />
+  </ItemGroup>
+
+</Project>

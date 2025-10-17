@@ -1,0 +1,251 @@
+﻿/* ================= HEADER ================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+html, body {
+    height: 100%;
+    min-height: 200vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.07);
+    padding: 10px 0;
+    margin-bottom: 10px;
+}
+
+.header-center {
+    position: relative;
+    width: 100%;
+    padding: 14px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tree-title {
+    margin: 0 auto;
+    font-size: 2rem;
+    color: #315CB8;
+    font-weight: 700;
+    text-align: center;
+    flex: 1;
+    pointer-events: none;
+}
+
+.back-btn {
+    position: absolute;
+    left: 24px;
+    top: 50%;
+    transform: translateY(-50 %);
+    padding: 10px 24px 10px 16px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    border: none;
+    background: #f3f6fa;
+    color: #315CB8;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(49, 92, 184, 0.08);
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    outline: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+    .back-btn: hover, .back-btn:focus {
+        background: #e6ecfa;
+        box-shadow: 0 4px 16px rgba(49, 92, 184, 0.13);
+    }
+
+/* ================= MAIN ================= */
+main {
+    padding-top: 5px;
+    padding-bottom: 10px;
+    flex: 1;
+}
+
+/* ================= TREE CONTAINER ================= */
+#tree-container,
+#schedule-container {
+    margin: 0px auto 10px auto;
+    background: #fff;
+    padding: 18px 18px 18px 18px;
+    border: 1px solid rgb(164, 164, 164);
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    width: 100vw;
+    max-width: 100vw;
+    min-width: 320px;
+    box-sizing: border-box;
+}
+
+.link {
+    fill: none;
+    stroke: #ccc;
+    stroke-width: 2px;
+}
+
+.node circle {
+    fill: #69b3a2;
+}
+
+.node text {
+    font: 12px sans-serif;
+    fill: #333;
+}
+
+.leaf {
+    marker-end: url(#arrowhead);
+}
+
+/* ================= SCHEDULE CONTAINER ================= */
+#schedule-container h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #2a3a4b;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+#virus-schedule {
+    width: 100%;
+    min-width: 1200px;
+    border-collapse: collapse;
+    font-size: 1rem;
+    background: #f9fafb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: none;
+    margin-bottom: 0;
+    table-layout: auto;
+    word-break: break-word;
+    white-space: normal;
+    max-width: none;
+}
+
+#schedule-container {
+    overflow-y: auto;
+    max-height: 500px;
+}
+
+.schedule-scroll-padding {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    position: relative;
+}
+
+    .schedule-scroll-padding::before,
+    .schedule-scroll-padding::after {
+        content: "";
+        display: block;
+        height: 24px;
+        flex-shrink: 0;
+    }
+
+    .schedule-scroll-padding::before {
+        order: -1;
+    }
+
+    .schedule-scroll-padding::after {
+        order: 2;
+    }
+
+/* ================= SCHEDULE TABLE ================= */
+#virus-schedule thead th {
+    position: sticky;
+    top: 0;
+    background: #315CB8;
+    color: #fff;
+    z-index: 2;
+}
+
+#virus-schedule thead {
+    background: #315CB8;
+    color: #fff;
+}
+
+#virus-schedule th, #virus-schedule td {
+    padding: 12px 10px;
+    text-align: left;
+    min-width: 100px;
+}
+
+#virus-schedule th {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+#virus-schedule tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: background 0.2s;
+}
+
+    #virus-schedule tbody tr:hover {
+        background: #eaf3fa;
+    }
+
+#virus-schedule td {
+    color: #374151;
+}
+
+@media(max-width: 800px) {
+    #tree-container,
+    #schedule-container {
+        padding: 8px 2px;
+        max-width: 98vw;
+    }
+
+    #virus-schedule th, #virus-schedule td {
+        padding: 7px 3px;
+        font-size: 0.95rem;
+        min-width: 60px;
+    }
+}
+
+/* ================= BUTTON GROUP ================= */
+.button-group {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+#download-btn {
+    display: inline-block;
+    margin: 20px 10px;
+    width: 700px;
+    padding: 10px 10px;
+    font-family: 'Roboto', Helvetica, sans-serif;
+    background-image: linear-gradient(to right, #315CB8, #5373B8);
+    border: none;
+    border-radius: 3px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+    #download-btn:hover {
+        transform: scale(1.03);
+        background-image: linear-gradient(to right, #5373B8, #315CB8);
+        margin-bottom: 20px;
+    }

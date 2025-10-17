@@ -1,0 +1,62 @@
+﻿@{
+    ViewData["Title"] = "fullTree";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate tree</title>
+    <link rel="stylesheet" href="~/css/fullTree.css" />
+</head>
+<body>
+    <header>
+        <!-- Navigation bar -->
+        <nav>
+            <!-- Logo -->
+            <div class="logo">
+                <img src="~/css/Logo.png" alt="logo" class="logo">
+            </div>
+
+
+            <!-- Navigation links -->
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a class="nav-link active" aria-current="page" href="#" id="recent-page">Generate Tree</a></li>
+            </ul>
+
+            <!-- Sign up button -->
+            <div id="sigupSection">
+                <button id="signupBtn">Sign up</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div id="tree-container">
+            <svg id="Tree"></svg>
+        </div>
+        <div class="button-group">
+            <button id="download-btn" class="button-animated">Download</button>
+            <button id="simplify-btn" class="button-animated">Simplify Tree</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- Added a wrapper for the footer content -->
+            <div id="footer-logo">
+                <img src="Logo.png" alt="logo" class="logo">
+            </div>
+            <!-- Copy rights   -->
+            <p id="copy-rights">© 2025 AViC PhyGen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="GenerateTree.js"></script>
+
+    <script src="~/js/fullTree.js"></script>
+</body>

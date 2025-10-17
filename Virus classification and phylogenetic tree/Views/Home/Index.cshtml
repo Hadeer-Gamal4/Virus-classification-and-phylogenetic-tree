@@ -1,0 +1,85 @@
+﻿@{
+    ViewData["Title"] = "Index";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/css/HomePage.css" />
+    <title>AViC PhyGen</title>
+</head>
+<body>
+    <script src="HomePage.js"></script>
+
+    <header>
+        <!-- Navigation bar -->
+        <nav>
+            <!-- Logo -->
+            <div class="logo">
+                <img src="~/css/Logo.png" alt="logo" class="logo">
+            </div>
+
+            <!-- Navigation links -->
+            <ul>
+                <li><a class="nav-link active" aria-current="page" href="#" id="recent-page">Home</a></li>
+                <li><a href="#">Generate Tree</a></li>
+                <li><a href="#">Saved Work</a></li>
+            </ul>
+
+            <!-- Sign up button -->
+            <div id="sigupSection">
+                <button id="signupBtn">Sign up</button>
+            </div>
+            <!-- user signup trial -->
+            <!-- <div id="user-info">
+                <h4 id="username-button">JohnDoe</button>
+                <button id="logout-button">Logout</button>
+            </div>   -->
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+        <!-- Sequence input  -->
+        <div class="input-container">
+            <!-- Text input -->
+            <textarea placeholder="Enter virus sequence"></textarea>
+
+            <!-- Separator line-->
+            <div class="separator">
+                <hr class="line">
+                <span>or</span>
+                <hr class="line">
+            </div>
+
+            <!-- File input -->
+            <div class="upload-container">
+                <p class="file-upload">Click to upload or drag and drop(.gb files)</p>
+                <input type="file" id="fileUpload">
+            </div>
+
+            <!-- Similarity level selection -->
+            <label for="classsification" class="class-label">Select Similarity level:</label>
+            <select id="class-level" class="form-select form-select-sm" placeholder="90%"></select>
+
+            <!-- Generate button -->
+            <button id="Generatebtn">Generate</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- Added a wrapper for the footer content -->
+            <div id="footer-logo">
+                <img src="Logo.png" alt="logo" class="logo">
+            </div>
+            <!-- Copy rights   -->
+            <p id="copy-rights">© 2025 AViC PhyGen. All rights reserved.</p>
+        </div>
+        <script src="~/js/HomePage.js"></script>
+    </footer>
+
+
